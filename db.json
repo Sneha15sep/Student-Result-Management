@@ -1,0 +1,18 @@
+{
+  "students": [
+    {
+      "id": "7cd0",
+      "name": "Sneha Agrawal",
+      "section": "EB",
+      "marks": "100",
+      "grade": "O"
+    },
+    {
+      "id": "94ea",
+      "name": "Sneha Agrawal",
+      "section": "EB",
+      "marks": "89",
+      "grade": "O"
+    }
+  ]
+}
